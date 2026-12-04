@@ -1,0 +1,10 @@
+{
+  "web_sources": [
+    "https://www.vinmec.com/vie/bai-viet/dau-hieu-som-bao-hieu-benh-tieu-duong-vi",
+    "https://www.vinmec.com/vie/benh/tieu-duong-tuyp-1-3041",
+    "https://www.vinmec.com/vie/bai-viet/che-do-dinh-duong-va-luyen-tap-cho-nguoi-benh-tieu-duong-vi"
+  ],
+  "pdf_sources": [
+    "data/raw/pdf/Huong-dan-chan-doan-va-dieu-tri-dai-thao-duong-tip-2-theo-Bo-Y-te-vnras.pdf"
+  ]
+}

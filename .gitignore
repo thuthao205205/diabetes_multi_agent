@@ -1,0 +1,28 @@
+# Virtual environment
+.venv/
+venv/
+.keras_cache/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Secrets & local env
+.env
+.streamlit/secrets.toml
+
+# Data & trained models
+data/raw/
+data/processed/
+data/training/
+data/*.db
+models/
+
+# Logs & OS files
+*.log
+logs/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

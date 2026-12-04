@@ -1,0 +1,15 @@
+streamlit>=1.68.0
+neo4j>=6.4.0
+google-genai>=1.0.0
+pypdf>=7.2.0
+beautifulsoup4>=4.15.0
+requests>=2.34.0
+tensorflow>=2.22.0
+scikit-learn>=1.9.0
+pandas>=3.1.0
+numpy>=2.5.0
+python-dotenv>=1.2.0
+pytest>=8.0.0
+shap>=0.46.0
+plotly>=5.24.0
+fpdf2>=2.8.0
